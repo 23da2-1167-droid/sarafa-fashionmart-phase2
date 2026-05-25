@@ -1,0 +1,7 @@
+﻿build/
+.dart_tool/
+.gradle/
+*.iml
+android/.gradle/
+android/local.properties
+ios/Flutter/ephemeral/
